@@ -1,1 +1,3 @@
 Two years ago, I tried to create a basic website, it's purpose was to document my research for my adventures. I had a limited knowledge of what I wanted to do, and how I planned to do it. This website will be a better attempt at trying to document my trip planning, travels and other adventures. 
+
+[!(https://imgs.search.brave.com/B7awG5OWFPrHoZ-4sADykVGUJJG55ZicUYlhyiDs-XE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMjE3/NTUzNzA5NS9waG90/by9iaWctY2VkYXIt/dHJlZS1uZWFyLWJl/bGxhLWNvb2xhLWJj/LWNhbmFkYS5qcGc_/cz02MTJ4NjEyJnc9/MCZrPTIwJmM9eFpO/UFZiaC0zTkpCN1V3/dUJnalFXUjNpOU5K/QjNyRkpXYkRYc1Fw/RDJKRT0)](link_url)
