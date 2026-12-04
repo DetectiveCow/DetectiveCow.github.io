@@ -1,4 +1,4 @@
-## TREE PLANTING
+## Tree Planting
 This summer, I plan on working as a tree planter from May-July. I'm doing this mainly to pay for my travels, as well as my university tuition in the coming year. 
 I don't want to fall in the trap of working 40+ hour weeks at a minimum wage job I despise. Having done this, I know there is more for me. Tree planting is hard work, and would honestly suck a lot of the time. But it puts some bread in my pockets and will nonetheless be a unique experience. 
 
