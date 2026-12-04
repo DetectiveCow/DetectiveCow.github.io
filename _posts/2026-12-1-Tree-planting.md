@@ -20,3 +20,7 @@ is right for them.
 Usually ~20$ that gets deducted from your pay each day to cover food. 
 - You need to take care of your feet. Good boots that fit are a must,
 and you must tend to your feet in order to prevent blisters, which could ruin your season.
+- You must buy you're own equipment ahead of time, this includes planting bags, shovels and
+  other stuff you might need to protect yourself from the elements.
+
+  I'm going to start my application process later this month, I will try and add updates as I go along this process. 
