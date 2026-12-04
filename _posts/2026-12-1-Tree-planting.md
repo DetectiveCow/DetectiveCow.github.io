@@ -4,7 +4,7 @@ I don't want to fall in the trap of working 40+ hour weeks at a minimum wage job
 
 I have been slowly researching this work for a few years. Here is everything I have discovered. 
 -Application season typically starts in December, you're encouraged
-to apply to many companies.
+ to apply to many companies.
 -It's easier to get hired if you have connections with someone
  in the industry.
 -Rookies tend to get hired at Rookie Mills (companies who only
